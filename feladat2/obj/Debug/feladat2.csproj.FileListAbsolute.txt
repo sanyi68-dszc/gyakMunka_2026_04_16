@@ -1,0 +1,6 @@
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\bin\Debug\feladat2.exe.config
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\bin\Debug\feladat2.exe
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\bin\Debug\feladat2.pdb
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\obj\Debug\feladat2.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\obj\Debug\feladat2.exe
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat2\obj\Debug\feladat2.pdb

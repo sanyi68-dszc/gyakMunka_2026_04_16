@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\bin\Debug\feladat1.exe.config
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\bin\Debug\feladat1.exe
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\bin\Debug\feladat1.pdb
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\obj\Debug\feladat1.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\obj\Debug\feladat1.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\obj\Debug\feladat1.exe
+C:\Users\tanulo\source\repos\MetodusDoga_SzatmariSandor\feladat1\obj\Debug\feladat1.pdb
